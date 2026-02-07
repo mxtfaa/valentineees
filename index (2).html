@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sidra 💕</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffd6e8, #ffeef5);
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.emoji {
+  font-size: 60px;
+}
+
+button {
+  padding: 12px 26px;
+  border-radius: 999px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+.no {
+  background: #eee;
+}
+
+.yes-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff4d6d, #ff85a1);
+  color: white;
+  text-align: center;
+}
+
+.yes-screen img {
+  width: 260px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="emoji">🐱💖</div>
+  <h2>Sidra Basir, will you be my Valentine?</h2>
+
+  <button class="yes" onclick="yesClicked()">Yes</button>
+  <button class="no" onmouseover="moveNo()">No</button>
+</div>
+
+<script>
+function moveNo() {
+  const btn = document.querySelector('.no');
+  const x = Math.random() * 200 - 100;
+  const y = Math.random() * 100 - 50;
+  btn.style.transform = `translate(${x}px, ${y}px)`;
+}
+
+function yesClicked() {
+  document.body.innerHTML = `
+    <div class="yes-screen">
+      <img src="https://scontent.fhdd3-1.fna.fbcdn.net/v/t1.15752-9/625044721_1380801410030510_4442064584152314304_n.webp?_nc_cat=101&_nc_cb=04374bf5-24e287ff&ccb=1-7&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOmNvbnRyb2wiXX0%3D&_nc_ohc=AOdKOvMi854Q7kNvwERSlL0&_nc_oc=Adm-wHFcv-O32TebPayselTtrydKjjWfzXUvFYXFn-j5pwu3AjSNWzgMLfeSB9r9Blc&_nc_zt=23&_nc_ht=scontent.fhdd3-1.fna&oh=03_Q7cD4gEwMXckhCQIr9hHxRJbtPmrOTZEJ_qyZ9owhwRyJXpVTQ&oe=69AEB950">
+      <h1>Yayyy 💕<br>
+      you made me the happiest boyfie ever 🥹<br>
+      my eepy babyy 💤💖</h1>
+    </div>
+  `;
+}
+</script>
+
+</body>
+</html>
